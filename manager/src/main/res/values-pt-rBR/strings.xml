@@ -176,7 +176,7 @@
     <string name="privilege_access_allowed_desc">Usa o ambiente Axeron sem perguntar.</string>
     <string name="privilege_access_ask_desc">Pergunta a você sempre que solicita acesso; \"permitir uma vez\" dura até o app ser fechado.</string>
     <string name="privilege_access_denied_desc">Recusado de imediato, sem caixa de diálogo.</string>
-    <string name="privilege_access_sheet_desc">O que acontece quando este app pede para usar o ambiente Axeron. Deixar como Permitido interrompe o app.</string>
+    <string name="privilege_access_sheet_desc">O que acontece quando este app pede para usar o ambiente Axeron. Mudar de Permitido para outra opção interrompe o app.</string>
     <string name="privilege_launch">Abrir app</string>
     <string name="privilege_enable_app">Ativar app</string>
     <string name="privilege_disabled_tag">Desativado · %s</string>
